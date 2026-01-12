@@ -1,0 +1,196 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #fff3e6; /* Warm, creamy background for a cozy food vibe */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background: #ffffff; /* Clean white container */
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    margin: 20px auto;
+}
+
+h2 {
+    text-align: center;
+    color: #d32f2f; /* Tomato red for headings */
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #2e7d32; /* Olive green for labels */
+    font-size: 16px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffe082; /* Light yellow border */
+    border-radius: 10px;
+    background-color: #fff8e1; /* Pale yellow input background */
+    font-size: 16px;
+    color: #333;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: #f57c00; /* Vibrant orange on focus */
+    box-shadow: 0 0 8px rgba(245, 124, 0, 0.3);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f57c00; /* Orange button for a warm, inviting feel */
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #ef6c00; /* Slightly darker orange on hover */
+    transform: translateY(-2px);
+}
+
+.error {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #ffebee; /* Light red for errors */
+    color: #d32f2f; /* Tomato red text */
+    text-align: center;
+    font-size: 14px;
+}
+
+.success {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #e8f5e9; /* Light green for success */
+    color: #2e7d32; /* Olive green text */
+    text-align: center;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #fbc02d; /* Bright yellow for table headers */
+    color: #ffffff;
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 12px;
+    background-color: #fff8e1; /* Pale yellow for table rows */
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+
+td:hover {
+    background-color: #ffecb3; /* Lighter yellow on hover */
+}
+
+table, th, td {
+    border: 1px solid #ffe082; /* Light yellow borders */
+}
+
+a {
+    color: #f57c00; /* Orange for links */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ef6c00; /* Darker orange on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .form-group input, .form-group select {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
+
+/* Add a header for navigation */
+header {
+    background-color: #d32f2f; /* Tomato red header */
+    color: #ffffff;
+    padding: 15px 0;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Add subtle animations for interactive elements */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.container {
+    animation: fadeIn 0.5s ease-in;
+}
